@@ -1,0 +1,6 @@
+{
+  "name": "ECHOSENSE AI — Acoustic Intelligence & Anomaly Detection",
+  "description": "Enterprise acoustic intelligence platform for digital signal processing, sound classification, anomaly detection, real-time monitoring, and AI-assisted audio reporting.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
