@@ -1,43 +1,62 @@
-# ECHOSENSE AI — Intelligent Acoustic Intelligence & Anomaly Detection Platform
+# 🔊 ECHOSENSE AI
+### Intelligent Acoustic Intelligence & Audio Anomaly Detection Platform
 
-ECHOSENSE AI is a software-only acoustic analysis, sound classification, and anomaly detection web platform built with React, TypeScript, Tailwind CSS, Recharts, Web Audio API DSP, Express, and server-side Gemini AI integration (`ECHO ASSISTANT`).
+**ECHOSENSE AI** is an AI-powered acoustic intelligence platform designed to analyze audio signals, recognize sound patterns, classify acoustic events, and detect abnormal sound behavior using machine learning and digital signal processing.
 
-## Core Capabilities
+The platform transforms raw audio into meaningful insights through intelligent audio preprocessing, feature extraction, sound classification, and anomaly detection.
 
-- **Audio Analysis Studio**: Drag-and-drop WAV, MP3, and FLAC uploads (plus synthesized reference PCM waveforms), full audio playback, interactive waveform & Mel spectrogram canvases, and genuine Radix-2 FFT digital signal processing (RMS energy, ZCR, Spectral Centroid, Spectral Bandwidth, 85% Spectral Rolloff, 13 MFCCs, Frequency Band distribution).
-- **Sound Classification**: Transparent DSP-feature baseline classifier across 9 categories (`Engine`, `Fan`, `Pump`, `Mechanical`, `Alarm`, `Environmental`, `Human speech`, `Background noise`, `Unknown`) with optional k-NN adaptation using user-uploaded dataset samples.
-- **Acoustic Anomaly Detection**: Multi-feature Z-score baseline comparison paired with robust MAD temporal frame scanning to highlight unusual time segments and severity without overclaiming physical equipment diagnoses.
-- **Real-Time Audio Monitoring**: Browser Web Audio API microphone monitoring with explicit pre-permission consent, live oscilloscope, FFT frequency spectrum, dBFS level meter, short-window analysis, and optional snapshot saving.
-- **Audio Comparison**: Side-by-side waveform, Mel spectrogram, MFCC, and frequency distribution comparison with cosine similarity & evidence summary.
-- **Reports & Export**: Full technical inspection report with downloadable PDF export (`jsPDF`).
-- **ECHO ASSISTANT**: Integrated Gemini AI assistant (`gemini-4-hydrogen` via `@google/genai` Interactions API on the server) grounded strictly in extracted DSP measurements.
+Unlike traditional audio players, ECHOSENSE AI focuses on understanding audio signals and identifying patterns that may indicate unusual acoustic activity.
 
-## Local Development
+## 🚀 Key Features
 
-1. Install Node.js dependencies:
-   ```bash
-   npm install
-   ```
-2. Configure environment variables in `.env` (see `.env.example`):
-   ```bash
-   GEMINI_API_KEY="your_api_key"
-   ```
-3. Start the full-stack Express + Vite server on port 3000:
-   ```bash
-   npm run dev
-   ```
-4. Build for production:
-   ```bash
-   npm run build
-   npm start
-   ```
+- **Audio Upload & Processing:** Upload and analyze audio recordings.
+- **Sound Classification:** Identify and categorize different acoustic events.
+- **Audio Anomaly Detection:** Detect unusual sound patterns using machine learning.
+- **Waveform Visualization:** Visual representation of audio signals.
+- **Spectrogram Analysis:** Analyze audio frequencies and time-based patterns.
+- **Feature Extraction:** Extract MFCC, Mel Spectrogram, and other acoustic features.
+- **AI Confidence Scores:** Display prediction confidence.
+- **Analysis Dashboard:** View audio insights and analysis history.
+- **Audio Comparison:** Compare different audio recordings.
+- **Real-Time Audio Analysis:** Planned microphone-based monitoring capability.
 
-## Independent Python FastAPI Microservice (`/backend-fastapi`)
+## 🧠 Technology Stack
 
-A standalone Python FastAPI + Librosa + Scikit-learn + PostgreSQL blueprint is included under `/backend-fastapi/` for teams deploying dedicated Python DSP workers:
+- Python
+- PyTorch / Scikit-learn
+- Librosa
+- NumPy & SciPy
+- React.js
+- TypeScript
+- FastAPI
+- PostgreSQL
+- Plotly
 
-```bash
-cd backend-fastapi
-pip install -r requirements.txt
-uvicorn main:app --host 0.0.0.0 --port 8000
-```
+## 🎯 Applications
+
+- Industrial equipment sound monitoring
+- Predictive maintenance research
+- Acoustic anomaly detection
+- Environmental sound classification
+- Machine condition monitoring
+- Intelligent audio surveillance
+
+## 🔮 Future Enhancements
+
+- Real-time acoustic monitoring
+- Advanced deep-learning architectures
+- Predictive maintenance analytics
+- Explainable AI-based sound analysis
+- Multi-device monitoring
+- Cloud-based audio intelligence
+- Mobile application integration
+
+## 🎓 Project Objective
+
+The primary objective of ECHOSENSE AI is to bridge the gap between digital signal processing and artificial intelligence by developing an intelligent system capable of understanding, analyzing, and interpreting acoustic information.
+
+**ECHOSENSE AI – Turning Sound into Intelligence.**
+
+---
+
+*An AI/ML and software engineering project focused on intelligent acoustic analysis.*
